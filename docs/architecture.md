@@ -47,3 +47,15 @@ Record the commands you run and what each failure means.
 - Frontend command: `npm test --prefix octofit-tracker/frontend`
 - Backend build command: `npm run build --prefix octofit-tracker/backend`
 - Frontend build command: `npm run build --prefix octofit-tracker/frontend`
+
+##Smallest safe implementation order
+
+Implement Mongoose models and required fields.
+Implement and verify the seed script.
+Implement API routes and services one capability at a time:
+Activities
+Teams
+Leaderboard
+Workout suggestions
+Build the frontend routes/API client, following the same capability order.
+Run the data, API, and frontend contract suites after each capability; finish with both build commands.
